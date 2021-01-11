@@ -6,7 +6,7 @@ Fonctionnalités à implémenter :
 - Définition du profil (epic)
     - Choix de régime (US)
         - ~Sélectionner ou désélectionner un régime (US)~
-        [x] Rechercher un régime particulier (US)
+        [x] - Rechercher un régime particulier (US)
         - ~Avoir un aperçu de tous mes choix pour éditer (US)~
     - Je n'aime pas (US)
         - ~Sélectionner ou désélectionner un composant (US)~
