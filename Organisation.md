@@ -34,7 +34,7 @@ Fonctionnalités à implémenter :
     - ~Voir la photo/nom du produit (US)~
     - Voir si le produit est compatible (US)
     - Afficher pourquoi le produit ne correspond pas au profil (US)
-    - Voir la liste des ingrédients (US)
+    - ~Voir la liste des ingrédients~ (US)
     - Afficher des infos diverses (à préciser) (US)
 
 - Voir les produits similaires (US)
@@ -57,5 +57,5 @@ Fonctionnalités à implémenter :
 - Non défini
 
 # Release 2.0 (08/02)
-- US1: 
+- US1: Voir les produits similaires
 - US2: 
