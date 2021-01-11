@@ -5,37 +5,37 @@ Fonctionnalités à implémenter :
 
 - Définition du profil (epic)
     - Choix de régime (US)
-        - ~Sélectionner ou désélectionner un régime (US)~
+        - [x] Sélectionner ou désélectionner un régime (US)
         - [x] Rechercher un régime particulier (US)
-        - ~Avoir un aperçu de tous mes choix pour éditer (US)~
+        - [x] Avoir un aperçu de tous mes choix pour éditer (US)
     - Je n'aime pas (US)
-        - ~Sélectionner ou désélectionner un composant (US)~
-        - Rechercher un composant particulier (US)
-        - ~Avoir un aperçu de tous mes choix pour éditer (US)~
+        - [x] Sélectionner ou désélectionner un composant (US)
+        - [ ] Rechercher un composant particulier (US)
+        - [x] Avoir un aperçu de tous mes choix pour éditer (US)
     - Je ne peux pas (US)
-        - ~Sélectionner ou désélectionner un composant (US)~
-        - Rechercher un composant particulier (US)
-        - ~Avoir un aperçu de tous mes choix pour éditer (US)~
+        - [x] Sélectionner ou désélectionner un composant (US)
+        - [ ] Rechercher un composant particulier (US)
+        - [x] Avoir un aperçu de tous mes choix pour éditer (US)
 
 - Modifier mon profil (epic)
-    - Changer le régime (US)
-    - Changer ce que je n'aime pas (US)
-    - Changer ce que je ne peux pas (US)
+    - [ ] Changer le régime (US)
+    - [ ] Changer ce que je n'aime pas (US)
+    - [ ] Changer ce que je ne peux pas (US)
 
 - Scanner un produit (epic)
-    - Cas d'erreur (US)
-    - ~Cas où on trouve le produit (US)~
+    - [ ] Cas d'erreur (US)
+    - [x] Cas où on trouve le produit (US)
 
 - Rechercher un produit avec la barre de recherche (US)
 
 - Avoir de l'auto complétion sur la barre de recherche
 
 - Voir les infos d'un produit (epic)
-    - ~Voir la photo/nom du produit (US)~
-    - ~Voir si le produit est compatible (US)~
-    - Afficher pourquoi le produit ne correspond pas au profil (US)
-    - ~Voir la liste des ingrédients~ (US)
-    - Afficher des infos diverses (à préciser) (US)
+    - [x] Voir la photo/nom du produit (US)
+    - [x] Voir si le produit est compatible (US)
+    - [ ] Afficher pourquoi le produit ne correspond pas au profil (US)
+    - [x] Voir la liste des ingrédients (US)
+    - [ ] Afficher des infos diverses (à préciser) (US)
 
 - Voir les produits similaires (US)
 
