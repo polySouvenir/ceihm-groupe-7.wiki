@@ -4,18 +4,18 @@ Fonctionnalités à implémenter :
 - Au démarrage, avoir le choix entre définir son profil et utiliser directement l'appli (US)
 
 - Définition du profil (epic)
-    - Choix de régime (epic)
+    - Choix de régime (US)
         - ~Sélectionner ou désélectionner un régime (US)~
         - Rechercher un régime particulier (US)
-        - Avoir un aperçu de tous mes choix pour éditer (US)
-    - Je n'aime pas (epic)
-        - Sélectionner ou désélectionner un composant (US)
+        - ~Avoir un aperçu de tous mes choix pour éditer (US)~
+    - Je n'aime pas (US)
+        - ~Sélectionner ou désélectionner un composant (US)~
         - Rechercher un composant particulier (US)
-        - Avoir un aperçu de tous mes choix pour éditer (US)
-    - Je ne peux pas (epic)
-        - Sélectionner ou désélectionner un composant (US)
+        - ~Avoir un aperçu de tous mes choix pour éditer (US)~
+    - Je ne peux pas (US)
+        - ~Sélectionner ou désélectionner un composant (US)~
         - Rechercher un composant particulier (US)
-        - Avoir un aperçu de tous mes choix pour éditer (US)
+        - ~Avoir un aperçu de tous mes choix pour éditer (US)~
 
 - Modifier mon profil (epic)
     - Changer le régime (US)
@@ -32,7 +32,7 @@ Fonctionnalités à implémenter :
 
 - Voir les infos d'un produit (epic)
     - ~Voir la photo/nom du produit (US)~
-    - Voir si le produit est compatible (US)
+    - ~Voir si le produit est compatible (US)~
     - Afficher pourquoi le produit ne correspond pas au profil (US)
     - ~Voir la liste des ingrédients~ (US)
     - Afficher des infos diverses (à préciser) (US)
