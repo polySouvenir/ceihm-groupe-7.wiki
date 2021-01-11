@@ -50,8 +50,10 @@ Fonctionnalités à implémenter :
 # Release 1.0 (25/01)
 - US1: Navigation vers la page d'infos après le scan
 - US2: Avoir une page "Choix du régime" avec un choix de régime (en utilisant le composant créé à la snapshot)
-- US3 : Ajouter une liste d'ingrédients dans les infos d'un produit
-- US4 : Afficher si oui ou non le produit correspond au profil
+- US3: Avoir une page "Je ne peux pas" avec un choix de régime
+- US4: Avoir une page "Je n'aime pas" avec un choix de régime
+- US5 : Ajouter une liste d'ingrédients dans les infos d'un produit
+- US6 : Afficher si oui ou non le produit correspond au profil
 
 # Snapshot 1.1 (01/02)
 - Non défini
