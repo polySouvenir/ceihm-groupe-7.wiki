@@ -10,11 +10,11 @@ Fonctionnalités à implémenter :
         - [x] Avoir un aperçu de tous mes choix pour éditer (US)
     - Je n'aime pas (US)
         - [x] Sélectionner ou désélectionner un composant (US)
-        - [ ] Rechercher un composant particulier (US)
+        - [x] Rechercher un composant particulier (US)
         - [x] Avoir un aperçu de tous mes choix pour éditer (US)
     - Je ne peux pas (US)
         - [x] Sélectionner ou désélectionner un composant (US)
-        - [ ] Rechercher un composant particulier (US)
+        - [x] Rechercher un composant particulier (US)
         - [x] Avoir un aperçu de tous mes choix pour éditer (US)
 
 - Modifier mon profil (epic)
@@ -23,12 +23,12 @@ Fonctionnalités à implémenter :
     - [ ] Changer ce que je ne peux pas (US)
 
 - Scanner un produit (epic)
-    - [ ] Cas d'erreur (US)
+    - [x] Cas d'erreur (US)
     - [x] Cas où on trouve le produit (US)
 
-- Rechercher un produit avec la barre de recherche (US)
+- [x] Rechercher un produit avec la barre de recherche (US)
 
-- Avoir de l'auto complétion sur la barre de recherche
+- [x] Avoir de l'auto complétion sur la barre de recherche
 
 - Voir les infos d'un produit (epic)
     - [x] Voir la photo/nom du produit (US)
