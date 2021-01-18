@@ -62,9 +62,7 @@ Fonctionnalités à implémenter :
 - US1: Pouvoir rechercher un régime/aliment depuis une barre de recherche depuis la création de profil (US)
 - US2: Pouvoir rechercher un produit à l'écrit depuis la page d'accueil (US)
 - US3: Voir la progression de la création du profil (US)
-- US4: Changer le régime (US)
-- US5: Changer ce que je n'aime pas (US)
-- US6: Changer ce que je ne peux pas (US)
+- US4: Changer le profil (régime/j'aime/je peux pas) (US)
 
 # Release 2.0 (08/02)
 - US1: Voir les produits similaires (US)
