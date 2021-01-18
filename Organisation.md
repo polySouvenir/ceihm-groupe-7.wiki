@@ -53,9 +53,10 @@ Fonctionnalités à implémenter :
 - US3: Avoir une page "Je ne peux pas" avec un choix de régime (+ajouter des mocks d'ingrédients)
 - US4: Avoir une page "Je n'aime pas" avec un choix de régime
 - US5: Ajouter une liste d'ingrédients dans les infos d'un produit
-- US6: Afficher si oui ou non le produit correspond au profil
-- US7: Avoir une page de choix entre Définir le profil et la page principale
-- US7: Avoir une section qui s'affiche si il y a des articles similaires (US)
+- US6: Avoir une popup qui affiche ce qu'on a sélectionné
+- US7: Afficher si oui ou non le produit correspond au profil
+- US8: Avoir une page de choix entre Définir le profil et la page principale
+- US9: Avoir une section qui s'affiche si il y a des articles similaires (US)
 
 # Snapshot 1.1 (01/02)
 - US1: Pouvoir rechercher un régime/aliment depuis une barre de recherche depuis la création de profil (US)
