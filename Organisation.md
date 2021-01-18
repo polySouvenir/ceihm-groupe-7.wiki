@@ -56,7 +56,6 @@ Fonctionnalités à implémenter :
 - US6: Avoir une popup qui affiche ce qu'on a sélectionné
 - US7: Afficher si oui ou non le produit correspond au profil
 - US8: Avoir une page de choix entre Définir le profil et la page principale
-- US9: Avoir une section qui s'affiche si il y a des articles similaires (US)
 
 # Snapshot 1.1 (01/02)
 - US1: Pouvoir rechercher un régime/aliment depuis une barre de recherche depuis la création de profil (US)
@@ -67,7 +66,8 @@ Fonctionnalités à implémenter :
 # Release 2.0 (08/02)
 - US1: Voir les produits similaires (US)
 - US2: Scanner un produit non répertorié (US)
-- US4: Autocomplétion lorsque je cherche un produit (moins prioritaire) (US)
-- US5: Afficher pourquoi le produit ne correspond pas au profil (US)
-- US7: Avoir une section Autres Infos (label/provenance et liste d'ingrédients) (US)
+- US3: Autocomplétion lorsque je cherche un produit (moins prioritaire) (US)
+- US4: Afficher pourquoi le produit ne correspond pas au profil (US)
+- US5: Avoir une section Autres Infos (label/provenance et liste d'ingrédients) (US)
+- US6: Avoir une section qui s'affiche si il y a des articles similaires (US)
 
