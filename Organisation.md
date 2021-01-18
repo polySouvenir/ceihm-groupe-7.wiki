@@ -1,7 +1,7 @@
 ## Fonctionnalités :
 Fonctionnalités à implémenter :
 
-- Au démarrage, avoir le choix entre définir son profil et utiliser directement l'appli (US)
+- [x] Au démarrage, avoir le choix entre définir son profil et utiliser directement l'appli (US)
 
 - Définition du profil (epic)
     - Choix de régime (US)
@@ -18,9 +18,9 @@ Fonctionnalités à implémenter :
         - [x] Avoir un aperçu de tous mes choix pour éditer (US)
 
 - Modifier mon profil (epic)
-    - [ ] Changer le régime (US)
-    - [ ] Changer ce que je n'aime pas (US)
-    - [ ] Changer ce que je ne peux pas (US)
+    - [x] Changer le régime (US)
+    - [x] Changer ce que je n'aime pas (US)
+    - [x] Changer ce que je ne peux pas (US)
 
 - Scanner un produit (epic)
     - [x] Cas d'erreur (US)
@@ -33,9 +33,9 @@ Fonctionnalités à implémenter :
 - Voir les infos d'un produit (epic)
     - [x] Voir la photo/nom du produit (US)
     - [x] Voir si le produit est compatible (US)
-    - [ ] Afficher pourquoi le produit ne correspond pas au profil (US)
+    - [x] Afficher pourquoi le produit ne correspond pas au profil (US)
     - [x] Voir la liste des ingrédients (US)
-    - [ ] Afficher des infos diverses (à préciser) (US)
+    - [x] Afficher des infos diverses (à préciser) (US)
 
 - Voir les produits similaires (US)
 
@@ -50,14 +50,26 @@ Fonctionnalités à implémenter :
 # Release 1.0 (25/01)
 - US1: Navigation vers la page d'infos après le scan
 - US2: Avoir une page "Choix du régime" avec un choix de régime (en utilisant le composant créé à la snapshot)
-- US3: Avoir une page "Je ne peux pas" avec un choix de régime
+- US3: Avoir une page "Je ne peux pas" avec un choix de régime (+ajouter des mocks d'ingrédients)
 - US4: Avoir une page "Je n'aime pas" avec un choix de régime
-- US5 : Ajouter une liste d'ingrédients dans les infos d'un produit
-- US6 : Afficher si oui ou non le produit correspond au profil
+- US5: Ajouter une liste d'ingrédients dans les infos d'un produit
+- US6: Afficher si oui ou non le produit correspond au profil
+- US7: Avoir une page de choix entre Définir le profil et la page principale
+- US7: Avoir une section qui s'affiche si il y a des articles similaires (US)
 
 # Snapshot 1.1 (01/02)
-- Non défini
+- US1: Pouvoir rechercher un régime/aliment depuis une barre de recherche depuis la création de profil (US)
+- US2: Pouvoir rechercher un produit à l'écrit depuis la page d'accueil (US)
+- US3: Voir la progression de la création du profil (US)
+- US4: Changer le régime (US)
+- US5: Changer ce que je n'aime pas (US)
+- US6: Changer ce que je ne peux pas (US)
 
 # Release 2.0 (08/02)
-- US1: Voir les produits similaires
-- US2: 
+- US1: Voir les produits similaires (US)
+- US2: Scanner un produit non répertorié (US)
+- US3: Scanner un produit non répertorié (US)
+- US4: Autocomplétion lorsque je cherche un produit (moins prioritaire) (US)
+- US5: Afficher pourquoi le produit ne correspond pas au profil (US)
+- US7: Avoir une section Autres Infos (label/provenance et liste d'ingrédients) (US)
+
