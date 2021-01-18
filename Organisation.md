@@ -67,7 +67,6 @@ Fonctionnalités à implémenter :
 # Release 2.0 (08/02)
 - US1: Voir les produits similaires (US)
 - US2: Scanner un produit non répertorié (US)
-- US3: Scanner un produit non répertorié (US)
 - US4: Autocomplétion lorsque je cherche un produit (moins prioritaire) (US)
 - US5: Afficher pourquoi le produit ne correspond pas au profil (US)
 - US7: Avoir une section Autres Infos (label/provenance et liste d'ingrédients) (US)
